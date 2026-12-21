@@ -8,7 +8,7 @@
 
 | № | Критерій | Стан | Де в коді / як зробимо |
 |---|---|---|---|
-| 1 | База даних | ✅ | SQLite, вбудована в Node.js: `server/db.js`, 10 таблиць |
+| 1 | База даних | ✅ | SQLite, вбудована в Node.js: `server/db.js`, 18 таблиць |
 | 2 | Backend | ✅ | `server/` — власний HTTP-сервер на Node.js |
 | 3 | Завантаження файлів | ✅ | Фото профілю та імпорт списку: `router.upload` і `readUpload` у `server/http.js` |
 | 4 | Обробка PDF/DOCX/XLSX/CSV | ✅ | Читання й запис XLSX і CSV власним кодом: `server/formats/` |
